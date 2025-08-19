@@ -1,0 +1,25 @@
+{
+    "version": "2.0",
+    "logging": {
+        "applicationInsights": {
+            "samplingSettings": {
+                "isEnabled": true,
+                "excludedTypes": "Request"
+            }
+        }
+    },
+    "extensionBundle": {
+        "id": "Microsoft.Azure.Functions.ExtensionBundle",
+        "version": "[3.15.0, 5.0.0)"
+    },
+        "extensions": {
+        "durableTask": {
+                  "notifications": {
+                    "eventGrid": {
+                        "topicEndpoint": "https://test-eg.italynorth-1.eventgrid.azure.net/api/events",
+                        "keySettingName": "EventGridKey"
+                    }
+                }
+            }}
+}
+
